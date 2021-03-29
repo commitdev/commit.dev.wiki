@@ -1,6 +1,6 @@
-All scores are based on complexity (not time):
+All scores are based on complexity (not time, but we show "rough times" here):
 
-Points|Rough time
+Points|Roughly
 :-:|:-:
 1|Less than an hour
 2|A few hours
