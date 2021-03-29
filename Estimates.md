@@ -20,4 +20,4 @@ This project uses the following labels that correspond to the table above:
 - `Estimate - 5`
 - `Estimate - 8`
 
-See https://github.com/commitdev/commit.dev/labels.
+See https://github.com/commitdev/commit.dev/labels
